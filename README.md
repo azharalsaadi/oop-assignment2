@@ -1,14 +1,5 @@
 # OOP-2 Assignments — Description Only
 
-### Rules:
-- Searching is allowed
-- Copy + Paste code is not allowed
-- ChatGPT usage is NOT allowed
-- Solve in code yourself and upload to GitHub
-- Think & plan before coding
-
----
-
 ## Assignment 1 — Book Class System (Easy)
 Create a class `Book` with:
 - Title
